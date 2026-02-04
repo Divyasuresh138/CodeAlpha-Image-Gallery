@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1><i class="fas fa-images"></i> Image Gallery</h1>
+            <p>Explore our beautiful collection of images</p>
+        </header>
+
+        <!-- Filter Buttons -->
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">
+                <i class="fas fa-th"></i> All
+            </button>
+            <button class="filter-btn" data-filter="nature">
+                <i class="fas fa-leaf"></i> Nature
+            </button>
+            <button class="filter-btn" data-filter="architecture">
+                <i class="fas fa-building"></i> Architecture
+            </button>
+            <button class="filter-btn" data-filter="animals">
+                <i class="fas fa-paw"></i> Animals
+            </button>
+            <button class="filter-btn" data-filter="travel">
+                <i class="fas fa-plane"></i> Travel
+            </button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery" id="gallery">
+            <!-- Nature Images -->
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600" alt="Mountain Landscape">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <h3>Mountain Landscape</h3>
+                        <p>Nature</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600" alt="Forest Path">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <h3>Forest Path</h3>
+                        <p>Nature</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600" alt="Tropical Beach">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <h3>Tropical Beach</h3>
+                        <p>Nature</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Architecture Images -->
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600" alt="Modern Building">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <h3>Modern Building</h3>
+                        <p>Architecture</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?w=600" alt="City Skyline">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <h3>City Skyline</h3>
+                        <p>Architecture</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="architecture">
+                <img src="https://images.unsplash.com/photo-1481026469463-66327c86e544?w=600" alt="Historic Bridge">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <h3>Historic Bridge</h3>
+                        <p>Architecture</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Animals Images -->
+             
+
+            <div class="gallery-item" data-category="animals">
+                <img src="https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?w=600" alt="Sea Turtle">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <h3>Sea Turtle</h3>
+                        <p>Animals</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="animals">
+                <img src="https://images.unsplash.com/photo-1425082661705-1834bfd09dca?w=600" alt="Cute Hamster">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <h3>Cute Hamster</h3>
+                        <p>Animals</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Travel Images -->
+            <div class="gallery-item" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=600" alt="Paris Eiffel Tower">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <h3>Paris Eiffel Tower</h3>
+                        <p>Travel</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600" alt="Japanese Temple">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <h3>Japanese Temple</h3>
+                        <p>Travel</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="travel">
+                <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=600" alt="Italian Coast">
+                <div class="overlay">
+                    <div class="overlay-content">
+                        <h3>Italian Coast</h3>
+                        <p>Travel</p>
+                        <button class="view-btn"><i class="fas fa-expand"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightbox-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <button class="lightbox-nav lightbox-prev" id="lightbox-prev">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="lightbox-image-container">
+                <img src="" alt="" id="lightbox-image">
+                <div class="lightbox-info">
+                    <h3 id="lightbox-title"></h3>
+                    <p id="lightbox-category"></p>
+                </div>
+            </div>
+            <button class="lightbox-nav lightbox-next" id="lightbox-next">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        <div class="lightbox-counter">
+            <span id="current-index">1</span> / <span id="total-images">12</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
